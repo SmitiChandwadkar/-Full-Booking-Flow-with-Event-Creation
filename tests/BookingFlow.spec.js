@@ -9,7 +9,7 @@ const USER_PASSWORD = 'Test@123';
 
 async function login(page) {
      const browser = await chromium.launch({
-    headless: false
+    //headless: false
     });
   await page.goto(`${BASE_URL}/login`);
   await page.getByPlaceholder('you@email.com').fill(USER_EMAIL);
