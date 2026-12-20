@@ -12,7 +12,7 @@ export default defineConfig({
   use: {
     
     trace: 'on-first-retry',
-    headless : false
+    headless : True
   },
 
   /* Configure projects for major browsers */
